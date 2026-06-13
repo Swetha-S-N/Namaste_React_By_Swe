@@ -1,0 +1,21 @@
+{
+  "name": "namste-react",
+  "version": "1.0.0",
+  "description": "Namste React by Swetha",
+  "scripts": {
+    "test": "jest"
+  },
+  "repository": {
+    "type": "git",
+    "url": "yes"
+  },
+  "keywords": [
+    "react",
+    "learn"
+  ],
+  "author": "Swetha",
+  "license": "ISC",
+  "devDependencies": {
+    "parcel": "^2.16.0"
+  }
+}
