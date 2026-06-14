@@ -1,4 +1,4 @@
-3619
+3623
 51C:\Users\ksnra\OneDrive\Desktop\Namste React\app.js134257911847076359 0
 101C:\Users\ksnra\OneDrive\Desktop\Namste React\node_modules\@swc\helpers\cjs\_sliced_to_array_loose.cjs134041083904530339 0
 82C:\Users\ksnra\OneDrive\Desktop\Namste React\node_modules\semver\ranges\outside.js134041083893851652 0
@@ -41,7 +41,7 @@
 102C:\Users\ksnra\OneDrive\Desktop\Namste React\node_modules\node-gyp-build-optional-packages\optional.js134041083877699899 0
 89C:\Users\ksnra\OneDrive\Desktop\Namste React\node_modules\caniuse-lite\data\regions\BE.js134041083902238688 0
 97C:\Users\ksnra\OneDrive\Desktop\Namste React\node_modules\@parcel\transformer-babel\src\config.js134041083904041040 0
-49C:\Users\ksnra\OneDrive\Desktop\Namste React\dist134257932614908430 1
+49C:\Users\ksnra\OneDrive\Desktop\Namste React\dist134259172987886668 1
 80C:\Users\ksnra\OneDrive\Desktop\Namste React\node_modules\@parcel\compressor-raw134041088595729203 1
 65C:\Users\ksnra\OneDrive\Desktop\Namste React\node_modules\is-glob134041088573777244 1
 107C:\Users\ksnra\OneDrive\Desktop\Namste React\node_modules\msgpackr-extract\node_modules\detect-libc\LICENSE134041083915391868 0
@@ -1534,6 +1534,7 @@
 106C:\Users\ksnra\OneDrive\Desktop\Namste React\node_modules\lightningcss\node_modules\detect-libc\index.d.ts134041083916630992 0
 81C:\Users\ksnra\OneDrive\Desktop\Namste React\node_modules\@parcel\reporter-tracer134041088606529834 1
 99C:\Users\ksnra\OneDrive\Desktop\Namste React\node_modules\@swc\helpers\src\_array_like_to_array.mjs134041083931846316 0
+74C:\Users\ksnra\OneDrive\Desktop\Namste React\dist\Namste React.e925a45a.js134259172987564792 0
 99C:\Users\ksnra\OneDrive\Desktop\Namste React\node_modules\lightningcss\node_modules\detect-libc\lib134041088730511800 1
 89C:\Users\ksnra\OneDrive\Desktop\Namste React\node_modules\caniuse-lite\data\regions\MN.js134041083942758247 0
 105C:\Users\ksnra\OneDrive\Desktop\Namste React\node_modules\lightningcss\node_modules\detect-libc\README.md134041083916565620 0
@@ -2144,6 +2145,7 @@
 107C:\Users\ksnra\OneDrive\Desktop\Namste React\node_modules\caniuse-lite\data\features\css-optional-pseudo.js134041083920824274 0
 107C:\Users\ksnra\OneDrive\Desktop\Namste React\node_modules\caniuse-lite\data\features\css-overflow-anchor.js134041083920879737 0
 100C:\Users\ksnra\OneDrive\Desktop\Namste React\node_modules\caniuse-lite\data\features\css-overflow.js134041083921084277 0
+75C:\Users\ksnra\OneDrive\Desktop\Namste React\dist\Namste React.ae434af4.css134259172987553885 0
 95C:\Users\ksnra\OneDrive\Desktop\Namste React\node_modules\@parcel\core\test\PublicAsset.test.js134041083929038577 0
 102C:\Users\ksnra\OneDrive\Desktop\Namste React\node_modules\caniuse-lite\data\features\css-page-break.js134041083921420057 0
 103C:\Users\ksnra\OneDrive\Desktop\Namste React\node_modules\caniuse-lite\data\features\css-reflections.js134041083922282675 0
@@ -3064,6 +3066,7 @@
 85C:\Users\ksnra\OneDrive\Desktop\Namste React\node_modules\@parcel\utils\src\is-url.js134041083920889717 0
 96C:\Users\ksnra\OneDrive\Desktop\Namste React\node_modules\@parcel\utils\src\isDirectoryInside.js134041083920967465 0
 89C:\Users\ksnra\OneDrive\Desktop\Namste React\node_modules\@parcel\utils\src\objectHash.js134041083921163451 0
+79C:\Users\ksnra\OneDrive\Desktop\Namste React\dist\Namste React.ae434af4.css.map134259172987853629 0
 92C:\Users\ksnra\OneDrive\Desktop\Namste React\node_modules\@parcel\utils\src\openInBrowser.js134041083921404935 0
 93C:\Users\ksnra\OneDrive\Desktop\Namste React\node_modules\@parcel\utils\src\parseCSSImport.js134041083921548086 0
 83C:\Users\ksnra\OneDrive\Desktop\Namste React\node_modules\@parcel\utils\src\path.js134041083921654774 0
@@ -3350,7 +3353,7 @@
 93C:\Users\ksnra\OneDrive\Desktop\Namste React\node_modules\@parcel\package-manager\src\Yarn.js134041083919909056 0
 96C:\Users\ksnra\OneDrive\Desktop\Namste React\node_modules\@parcel\package-manager\lib\index.d.ts134041083921684726 0
 94C:\Users\ksnra\OneDrive\Desktop\Namste React\node_modules\@parcel\package-manager\lib\index.js134041083917847650 0
-60C:\Users\ksnra\OneDrive\Desktop\Namste React\dist\index.html134257932614482180 0
+60C:\Users\ksnra\OneDrive\Desktop\Namste React\dist\index.html134259172987553885 0
 98C:\Users\ksnra\OneDrive\Desktop\Namste React\node_modules\@parcel\package-manager\lib\index.js.map134041083921522787 0
 92C:\Users\ksnra\OneDrive\Desktop\Namste React\node_modules\@parcel\optimizer-swc\package.json134041083910231118 0
 99C:\Users\ksnra\OneDrive\Desktop\Namste React\node_modules\@parcel\optimizer-swc\lib\SwcOptimizer.js134041083909990622 0
@@ -3618,3 +3621,4 @@
 75C:\Users\ksnra\OneDrive\Desktop\Namste React\dist\Namste React.3a01df49.css134257932614210250 0
 79C:\Users\ksnra\OneDrive\Desktop\Namste React\dist\Namste React.3a01df49.css.map134257932614407956 0
 78C:\Users\ksnra\OneDrive\Desktop\Namste React\dist\Namste React.7c0ccee6.js.map134257901940469872 0
+78C:\Users\ksnra\OneDrive\Desktop\Namste React\dist\Namste React.e925a45a.js.map134259172987876437 0
